@@ -1,5 +1,5 @@
 [versions]
-arrowVersion = "2.2.1.1"
+arrowVersion = "2.4.0"
 jupiterVersion = "6.0.2"
 
 [plugins]
